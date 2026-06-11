@@ -1,0 +1,569 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Isaiah Jairo Martinez | BSIT Student</title>
+  <link rel="stylesheet" href="style.css" />
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;500;600;700;800&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- ========== CURSOR ========== -->
+  <div class="cursor" id="cursor"></div>
+  <div class="cursor-follower" id="cursorFollower"></div>
+
+  <!-- ========== NAVIGATION ========== -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="#home" class="nav-logo">
+        <span class="logo-bracket">&lt;</span>IJM<span class="logo-bracket">/&gt;</span>
+      </a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home" class="nav-link active">Home</a></li>
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#skills" class="nav-link">Skills</a></li>
+        <li><a href="#projects" class="nav-link">Projects</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+      <div class="nav-actions">
+        <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">
+          <i class="fas fa-moon" id="themeIcon"></i>
+        </button>
+        <button class="hamburger" id="hamburger" aria-label="Menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ========== MOBILE MENU ========== -->
+  <div class="mobile-menu" id="mobileMenu">
+    <ul>
+      <li><a href="#home" class="mobile-link">Home</a></li>
+      <li><a href="#about" class="mobile-link">About</a></li>
+      <li><a href="#skills" class="mobile-link">Skills</a></li>
+      <li><a href="#projects" class="mobile-link">Projects</a></li>
+      <li><a href="#contact" class="mobile-link">Contact</a></li>
+    </ul>
+  </div>
+
+  <!-- ========== HERO SECTION ========== -->
+  <section class="hero" id="home">
+    <!-- Animated background grid -->
+    <div class="hero-bg">
+      <div class="grid-overlay"></div>
+      <div class="blob blob-1"></div>
+      <div class="blob blob-2"></div>
+      <div class="blob blob-3"></div>
+      <!-- Floating particles -->
+      <div class="particles" id="particles"></div>
+    </div>
+
+    <div class="hero-content">
+      <div class="hero-badge reveal-up">
+        <span class="badge-dot"></span>
+        Available for opportunities
+      </div>
+      <h1 class="hero-name reveal-up delay-1">
+        Isaiah Jairo<br /><span class="gradient-text">Martinez</span>
+      </h1>
+      <h2 class="hero-title reveal-up delay-2">
+        BSIT Student
+        <span class="separator">|</span>
+        <span class="accent-text">Aspiring AI Developer building intelligent solutions</span>
+      </h2>
+      <p class="hero-desc reveal-up delay-3">
+        Passionate about developing AI-powered digital solutions and<br class="hide-mobile" />
+        transforming ideas into impactful applications.
+      </p>
+      <div class="hero-buttons reveal-up delay-4">
+        <a href="#projects" class="btn btn-primary">
+          <span>View Projects</span>
+          <i class="fas fa-arrow-right"></i>
+        </a>
+        <a href="#contact" class="btn btn-outline">
+          <span>Contact Me</span>
+          <i class="fas fa-paper-plane"></i>
+        </a>
+      </div>
+      <div class="hero-socials reveal-up delay-5">
+        <a href="#" class="social-link" aria-label="GitHub"><i class="fab fa-github"></i></a>
+        <a href="#" class="social-link" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+        <a href="mailto:Isaiah.jairomartinez203@gmail.com" class="social-link" aria-label="Email"><i class="fas fa-envelope"></i></a>
+      </div>
+    </div>
+
+    <!-- Hero image / avatar placeholder -->
+    <div class="hero-visual reveal-right delay-2">
+      <div class="hero-card glass-card">
+        <div class="avatar-ring" id="avatarRing">
+          <div class="avatar-inner">
+            <img src="assets/profile-small.jpg" data-full="assets/profile.png" alt="Isaiah Jairo Martinez" class="avatar-img" id="profileImg" />
+          </div>
+          <!-- Decorative SVG text around the ring -->
+          <svg class="ring-svg" viewBox="0 0 200 200" aria-hidden="true">
+            <defs>
+              <path id="circlePath" d="M100,100 m0,-86 a86,86 0 1,1 0,172 a86,86 0 1,1 0,-172" />
+            </defs>
+          </svg>
+        </div>
+        <div class="avatar-meta">
+          <h4 class="avatar-name">Isaiah Jairo Martinez</h4>
+          <p class="avatar-role">BSIT Student • Aspiring AI Developer</p>
+        </div>
+        <div class="hero-stats">
+          <div class="stat">
+            <span class="stat-num">6+</span>
+            <span class="stat-label">Projects</span>
+          </div>
+          <div class="stat-divider"></div>
+          <div class="stat">
+            <span class="stat-num">3+</span>
+            <span class="stat-label">Tech Stacks</span>
+          </div>
+          <div class="stat-divider"></div>
+          <div class="stat">
+            <span class="stat-num">BSIT</span>
+            <span class="stat-label">Degree</span>
+          </div>
+        </div>
+        <div class="tech-tags">
+          <span class="tech-tag">Python</span>
+          <span class="tech-tag">Django</span>
+          <span class="tech-tag">HTML/CSS</span>
+          <span class="tech-tag">Flutter</span>
+          <span class="tech-tag">JavaScript</span>
+          <span class="tech-tag">MySQL</span>
+          <span class="tech-tag">PHP</span>
+          <span class="tech-tag">Supabase</span>
+
+        </div>
+      </div>
+    </div>
+
+    <div class="scroll-indicator">
+      <div class="scroll-line"></div>
+      <span>Scroll</span>
+    </div>
+  </section>
+
+  <!-- ========== ABOUT SECTION ========== -->
+  <section class="about section" id="about">
+    <div class="container">
+      <div class="section-header reveal-up">
+        <span class="section-tag">Get to know me</span>
+        <h2 class="section-title">About <span class="gradient-text">Me</span></h2>
+        <div class="section-line"></div>
+      </div>
+      <div class="about-grid">
+        <!-- About Left -->
+        <div class="about-visual reveal-left">
+          <div class="about-img-wrap glass-card">
+            <div class="about-code-block">
+              <div class="code-header">
+                <span class="dot red"></span>
+                <span class="dot yellow"></span>
+                <span class="dot green"></span>
+                <span class="code-title">about_me.js</span>
+              </div>
+              <pre class="code-body"><code><span class="c-keyword">const</span> <span class="c-var">developer</span> <span class="c-op">=</span> {
+  <span class="c-prop">name</span>: <span class="c-str">"Isaiah Jairo"</span>,
+  <span class="c-prop">degree</span>: <span class="c-str">"BSIT"</span>,
+  <span class="c-prop">role</span>: <span class="c-str">" AI Developer"</span>,
+  <span class="c-prop">passion</span>: <span class="c-str">"Building apps"</span>,
+  <span class="c-prop">goal</span>: <span class="c-str">"Real-world impact"</span>,
+  <span class="c-prop">status</span>: <span class="c-str">"Learning 🚀"</span>
+};</code></pre>
+            </div>
+            <div class="about-badges">
+              <div class="about-badge glass-card">
+                <i class="fas fa-graduation-cap"></i>
+                <span>BSIT Student</span>
+              </div>
+              <div class="about-badge glass-card">
+                <i class="fas fa-laptop-code"></i>
+                <span>Web Developer</span>
+              </div>
+              <div class="about-badge glass-card">
+                <i class="fas fa-mobile-alt"></i>
+                <span>App Developer</span>
+              </div>
+              <div class="about-badge glass-card">
+                <i class="fas fa-brain"></i>
+                <span>AI Enthusiast</span>
+              </div>
+            </div>
+          </div>
+        </div>
+        <!-- About Right -->
+        <div class="about-content reveal-right">
+          <h3 class="about-heading">A developer who loves<br /><span class="accent-text">creating meaningful experiences</span></h3>
+          <p class="about-text">
+           I am a BSIT student passionate about using AI to develop innovative digital solutions. I enjoy building meaningful web and mobile projects, exploring emerging technologies, and creating applications that solve real-world problems while continuously growing my skills as a future AI developer.
+          </p>
+          <p class="about-text">
+            From web systems to mobile applications, I enjoy exploring different technologies and applying them to build solutions that matter. I believe great software is built with both technical skill and empathy for the end user.
+          </p>
+          <div class="about-info-grid">
+            <div class="info-item">
+              <i class="fas fa-map-marker-alt"></i>
+              <div>
+                <span class="info-label">Location</span>
+                <span class="info-value">PRK 2-A, TUBOD CARMEN DAVAO DEL NORTE, PHILIPPINES
+                </span>
+              </div>
+            </div>
+            <div class="info-item">
+              <i class="fas fa-envelope"></i>
+              <div>
+                <span class="info-label">Email</span>
+                <span class="info-value">Isaiah.jairomartinez203@gmail.com</span>
+              </div>
+            </div>
+            <div class="info-item">
+              <i class="fas fa-book-open"></i>
+              <div>
+                <span class="info-label">Degree</span>
+                <span class="info-value">Bachelor of Science in Information Technology</span>
+              </div>
+            </div>
+            <div class="info-item">
+              <i class="fas fa-circle-dot"></i>
+              <div>
+                <span class="info-label">Status</span>
+                <span class="info-value available">Available for work</span>
+              </div>
+            </div>
+          </div>
+          <a href="#contact" class="btn btn-primary mt-2">
+            <span>Let's Talk</span>
+            <i class="fas fa-arrow-right"></i>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== SKILLS SECTION ========== -->
+  <section class="skills section" id="skills">
+    <div class="container">
+      <div class="section-header reveal-up">
+        <span class="section-tag">What I work with</span>
+        <h2 class="section-title">My <span class="gradient-text">Skills</span></h2>
+        <div class="section-line"></div>
+      </div>
+
+      <div class="skills-grid">
+        <!-- Frontend -->
+        <div class="skills-category reveal-up delay-1">
+          <div class="category-header">
+            <div class="category-icon">
+              <i class="fas fa-palette"></i>
+            </div>
+            <h3>Frontend</h3>
+          </div>
+          <div class="skill-cards">
+            <div class="skill-card glass-card">
+              <div class="skill-icon" style="--color: #e44d26;">
+                <i class="fab fa-html5"></i>
+              </div>
+              <span class="skill-name">HTML</span>
+              <div class="skill-bar"><div class="skill-fill" style="--w:90%"></div></div>
+            </div>
+            <div class="skill-card glass-card">
+              <div class="skill-icon" style="--color: #264de4;">
+                <i class="fab fa-css3-alt"></i>
+              </div>
+              <span class="skill-name">CSS</span>
+              <div class="skill-bar"><div class="skill-fill" style="--w:85%"></div></div>
+            </div>
+            <div class="skill-card glass-card">
+              <div class="skill-icon" style="--color: #f7df1e;">
+                <i class="fab fa-js"></i>
+              </div>
+              <span class="skill-name">JavaScript</span>
+              <div class="skill-bar"><div class="skill-fill" style="--w:75%"></div></div>
+            </div>
+            <div class="skill-card glass-card">
+              <div class="skill-icon" style="--color: #54c5f8;">
+                <i class="fas fa-mobile-screen"></i>
+              </div>
+              <span class="skill-name">Flutter</span>
+              <div class="skill-bar"><div class="skill-fill" style="--w:70%"></div></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Backend -->
+        <div class="skills-category reveal-up delay-2">
+          <div class="category-header">
+            <div class="category-icon">
+              <i class="fas fa-server"></i>
+            </div>
+            <h3>Backend</h3>
+          </div>
+          <div class="skill-cards">
+            <div class="skill-card glass-card">
+              <div class="skill-icon" style="--color: #8892bf;">
+                <i class="fab fa-php"></i>
+              </div>
+              <span class="skill-name">PHP</span>
+              <div class="skill-bar"><div class="skill-fill" style="--w:78%"></div></div>
+            </div>
+            <div class="skill-card glass-card">
+              <div class="skill-icon" style="--color: #4479a1;">
+                <i class="fas fa-database"></i>
+              </div>
+              <span class="skill-name">MySQL</span>
+              <div class="skill-bar"><div class="skill-fill" style="--w:80%"></div></div>
+            </div>
+            <div class="skill-card glass-card">
+              <div class="skill-icon" style="--color: #0c4b33;">
+                <i class="fab fa-python"></i>
+              </div>
+              <span class="skill-name">Django</span>
+              <div class="skill-bar"><div class="skill-fill" style="--w:65%"></div></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== PROJECTS SECTION ========== -->
+  <section class="projects section" id="projects">
+    <div class="container">
+      <div class="section-header reveal-up">
+        <span class="section-tag">What I've built</span>
+        <h2 class="section-title">My <span class="gradient-text">Projects</span></h2>
+        <div class="section-line"></div>
+      </div>
+      <div class="projects-grid">
+
+        <!-- Project 1 — Zodiac System -->
+        <div class="project-card glass-card reveal-up delay-1">
+          <!-- Project Preview Image -->
+          <div class="project-preview">
+            <img src="assets/project1-zodiac.png" alt="Zodiac System Preview" class="project-img" />
+            <div class="project-preview-overlay">
+              <span class="preview-label"><i class="fas fa-desktop"></i> Web App</span>
+            </div>
+          </div>
+          <div class="project-content">
+            <div class="project-header">
+              <div class="project-num">01</div>
+              <div class="project-links">
+                <a href="#" class="proj-icon-link" aria-label="View Project"><i class="fas fa-external-link-alt"></i></a>
+                <a href="#" class="proj-icon-link" aria-label="GitHub"><i class="fab fa-github"></i></a>
+              </div>
+            </div>
+            <div class="project-body">
+              <div class="project-icon-wrap">
+                <i class="fas fa-star-of-david"></i>
+              </div>
+              <h3 class="project-title">Zodiac System</h3>
+              <p class="project-desc">A system designed to provide zodiac-related information and personalized insights through an interactive user interface.</p>
+            </div>
+            <div class="project-footer">
+              <div class="project-tags">
+                <span class="tag">Python</span>
+                <span class="tag">Django</span>
+              </div>
+              <div class="project-actions">
+                <a href="#" class="btn btn-sm btn-primary"><span>View Project</span> <i class="fas fa-arrow-right"></i></a>
+                <a href="#" class="btn btn-sm btn-ghost"><i class="fab fa-github"></i></a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 2 — School Violation Monitoring System -->
+        <div class="project-card glass-card reveal-up delay-2">
+          <!-- Project Preview Image -->
+          <div class="project-preview project-preview--mobile">
+            <img src="assets/project2-violation.png" alt="School Violation Monitoring System Preview" class="project-img project-img--mobile" />
+            <div class="project-preview-overlay">
+              <span class="preview-label"><i class="fas fa-mobile-alt"></i> Mobile App</span>
+            </div>
+          </div>
+          <div class="project-content">
+            <div class="project-header">
+              <div class="project-num">02</div>
+              <div class="project-links">
+                <a href="#" class="proj-icon-link" aria-label="View Project"><i class="fas fa-external-link-alt"></i></a>
+                <a href="#" class="proj-icon-link" aria-label="GitHub"><i class="fab fa-github"></i></a>
+              </div>
+            </div>
+            <div class="project-body">
+              <div class="project-icon-wrap">
+                <i class="fas fa-shield-halved"></i>
+              </div>
+              <h3 class="project-title">School Violation Monitoring System</h3>
+              <p class="project-desc">A web-based system for recording, tracking, and managing student violations efficiently.</p>
+            </div>
+            <div class="project-footer">
+              <div class="project-tags">
+                <span class="tag">Flutter</span>
+                <span class="tag">Dart</span>
+                <span class="tag">Supabase</span>
+              </div>
+              <div class="project-actions">
+                <a href="#" class="btn btn-sm btn-primary"><span>View Project</span> <i class="fas fa-arrow-right"></i></a>
+                <a href="#" class="btn btn-sm btn-ghost"><i class="fab fa-github"></i></a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 3 — ShoeWise App -->
+        <div class="project-card glass-card reveal-up delay-3">
+          <!-- Project Preview Image -->
+          <div class="project-preview project-preview--mobile">
+            <img src="assets/project3-shoewise.png" alt="ShoeWise App Preview" class="project-img project-img--mobile" />
+            <div class="project-preview-overlay">
+              <span class="preview-label"><i class="fas fa-mobile-alt"></i> Mobile App</span>
+            </div>
+          </div>
+          <div class="project-content">
+            <div class="project-header">
+              <div class="project-num">03</div>
+              <div class="project-links">
+                <a href="#" class="proj-icon-link" aria-label="View Project"><i class="fas fa-external-link-alt"></i></a>
+                <a href="#" class="proj-icon-link" aria-label="GitHub"><i class="fab fa-github"></i></a>
+              </div>
+            </div>
+            <div class="project-body">
+              <div class="project-icon-wrap">
+                <i class="fas fa-shoe-prints"></i>
+              </div>
+              <h3 class="project-title">ShoeWise App</h3>
+              <p class="project-desc">A mobile application that helps users find and manage shoe recommendations based on preferences and needs.</p>
+            </div>
+            <div class="project-footer">
+              <div class="project-tags">
+                <span class="tag">Flutter</span>
+                <span class="tag">Dart</span>
+                <span class="tag">Firebase</span>
+              </div>
+              <div class="project-actions">
+                <a href="#" class="btn btn-sm btn-primary"><span>View Project</span> <i class="fas fa-arrow-right"></i></a>
+                <a href="#" class="btn btn-sm btn-ghost"><i class="fab fa-github"></i></a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== CONTACT SECTION ========== -->
+  <section class="contact section" id="contact">
+    <div class="container">
+      <div class="section-header reveal-up">
+        <span class="section-tag">Let's connect</span>
+        <h2 class="section-title">Contact <span class="gradient-text">Me</span></h2>
+        <div class="section-line"></div>
+      </div>
+      <div class="contact-grid">
+
+        <!-- Contact Info -->
+        <div class="contact-info reveal-left">
+          <h3 class="contact-heading">Let's build something <span class="accent-text">great together</span></h3>
+          <p class="contact-subtext">I'm always open to discussing new projects, creative ideas, or opportunities to be part of your vision.</p>
+
+          <div class="contact-cards">
+            <a href="https://www.facebook.com/isayajairo.martinez" target="_blank" class="contact-card glass-card">
+              <div class="contact-card-icon">
+                <i class="fab fa-facebook-f"></i>
+              </div>
+              <div class="contact-card-info">
+                <span class="contact-card-label">Facebook</span>
+                <span class="contact-card-value">Isaya Jairo Martinez</span>
+              </div>
+              <i class="fas fa-arrow-right contact-card-arrow"></i>
+            </a>
+            <a href="mailto:Isaiah.jairomartinez203@gmail.com" class="contact-card glass-card">
+              <div class="contact-card-icon">
+                <i class="fas fa-envelope"></i>
+              </div>
+              <div class="contact-card-info">
+                <span class="contact-card-label">Email</span>
+                <span class="contact-card-value">Isaiah.jairomartinez203@gmail.com</span>
+              </div>
+              <i class="fas fa-arrow-right contact-card-arrow"></i>
+            </a>
+          </div>
+        </div>
+
+        <!-- Contact Form -->
+        <div class="contact-form-wrap reveal-right">
+          <div class="glass-card form-card">
+            <form class="contact-form" id="contactForm" onsubmit="handleSubmit(event)">
+              <div class="form-group">
+                <label for="fullName">Full Name</label>
+                <div class="input-wrap">
+                  <i class="fas fa-user"></i>
+                  <input type="text" id="fullName" name="fullName" placeholder="Your full name" required />
+                </div>
+              </div>
+              <div class="form-group">
+                <label for="email">Email Address</label>
+                <div class="input-wrap">
+                  <i class="fas fa-envelope"></i>
+                  <input type="email" id="email" name="email" placeholder="your@email.com" required />
+                </div>
+              </div>
+              <div class="form-group">
+                <label for="message">Message</label>
+                <div class="input-wrap textarea-wrap">
+                  <i class="fas fa-comment-dots"></i>
+                  <textarea id="message" name="message" placeholder="Tell me about your project..." rows="5" required></textarea>
+                </div>
+              </div>
+              <button type="submit" class="btn btn-primary full-width">
+                <span>Send Message</span>
+                <i class="fas fa-paper-plane"></i>
+              </button>
+            </form>
+            <div class="form-success" id="formSuccess">
+              <div class="success-icon"><i class="fas fa-check"></i></div>
+              <h4>Message Sent!</h4>
+              <p>Thanks for reaching out. I'll get back to you soon!</p>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== FOOTER ========== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-inner">
+        <a href="#home" class="footer-logo">
+          <span class="logo-bracket">&lt;</span>IJM<span class="logo-bracket">/&gt;</span>
+        </a>
+        <p class="footer-copy">© 2026 Isaiah Jairo Martinez. All Rights Reserved.</p>
+        <div class="footer-socials">
+          <a href="#" class="social-link" aria-label="GitHub"><i class="fab fa-github"></i></a>
+          <a href="#" class="social-link" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+          <a href="mailto:Isaiah.jairomartinez203@gmail.com" class="social-link" aria-label="Email"><i class="fas fa-envelope"></i></a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Back to top -->
+  <button class="back-top" id="backTop" aria-label="Back to top">
+    <i class="fas fa-chevron-up"></i>
+  </button>
+
+  <script src="script.js"></script>
+</body>
+</html>
